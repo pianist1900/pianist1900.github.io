@@ -9,94 +9,87 @@
     <lastBuildDate>Wed, 12 Nov 2025 09:00:00 +0800</lastBuildDate>
     <atom:link href="https://pianist1900.github.io/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>python学习｜数据可视化</title>
+      <title>python学习6｜数据可视化</title>
       <link>https://pianist1900.github.io/notes/2025-11-26-nt-pycs-pics/</link>
       <pubDate>Wed, 12 Nov 2025 09:00:00 +0800</pubDate>
       <guid>https://pianist1900.github.io/notes/2025-11-26-nt-pycs-pics/</guid>
       <description>&lt;!-- &gt; 千里之行始于足下 --&gt;&#xA;&lt;h2 id=&#34;matplotlib&#34;&gt;Matplotlib&lt;/h2&gt;&#xA;&lt;p&gt;前面我们已经学习了利用&lt;code&gt;Pandas&lt;/code&gt; 读取数据，并对数据进行简单的分析，本节我们讲解一下利用&lt;code&gt;Python&lt;/code&gt;来做图。&lt;code&gt;Python&lt;/code&gt;有多个画图的库，例如&lt;code&gt;Matplotlib&lt;/code&gt;、&lt;code&gt;seaborn&lt;/code&gt;等，先简单学习&lt;code&gt;Python&lt;/code&gt;中最流行的数据可视化库之一：&lt;code&gt;Matplotlib&lt;/code&gt;。&lt;/p&gt;</description>
     </item>
     <item>
-      <title>python学习｜数据可视化</title>
+      <title>python学习6｜数据可视化</title>
       <link>https://pianist1900.github.io/post/2025-11-26-nt-pycs-pics/</link>
       <pubDate>Wed, 12 Nov 2025 09:00:00 +0800</pubDate>
       <guid>https://pianist1900.github.io/post/2025-11-26-nt-pycs-pics/</guid>
       <description>&lt;!-- &gt; 千里之行始于足下 --&gt;&#xA;&lt;h2 id=&#34;matplotlib&#34;&gt;Matplotlib&lt;/h2&gt;&#xA;&lt;p&gt;前面我们已经学习了利用&lt;code&gt;Pandas&lt;/code&gt; 读取数据，并对数据进行简单的分析，本节我们讲解一下利用&lt;code&gt;Python&lt;/code&gt;来做图。&lt;code&gt;Python&lt;/code&gt;有多个画图的库，例如&lt;code&gt;Matplotlib&lt;/code&gt;、&lt;code&gt;seaborn&lt;/code&gt;等，先简单学习&lt;code&gt;Python&lt;/code&gt;中最流行的数据可视化库之一：&lt;code&gt;Matplotlib&lt;/code&gt;。&lt;/p&gt;</description>
     </item>
     <item>
-      <title>python学习｜文件处理(pandas进阶)</title>
-      <link>https://pianist1900.github.io/atmosphere/2025-10-22-nt-pycs-file-handling3/</link>
-      <pubDate>Wed, 22 Oct 2025 09:00:00 +0800</pubDate>
-      <guid>https://pianist1900.github.io/atmosphere/2025-10-22-nt-pycs-file-handling3/</guid>
-      <description>&lt;!-- &gt; 千里之行始于足下 --&gt;&#xA;&lt;h3 id=&#34;pandas数据处理分析与输出&#34;&gt;Pandas数据处理、分析与输出&lt;/h3&gt;&#xA;&lt;p&gt;前面我们已经学习了&lt;code&gt;Pandas&lt;/code&gt; 的基础操作，本节开始数据处理与分析层，也就是 &lt;code&gt;Pandas&lt;/code&gt; 的核心能力部分，需要掌握 &lt;code&gt;Pandas&lt;/code&gt; 在数据整理、统计分析、分组计算、时间序列处理等方面的常用功能，学会完成从“原始数据”到“分析结果”的关键步骤。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>python学习｜文件处理(pandas进阶)</title>
+      <title>python学习5｜文件处理(pandas进阶)</title>
       <link>https://pianist1900.github.io/notes/2025-10-22-nt-pycs-file-handling3/</link>
       <pubDate>Wed, 22 Oct 2025 09:00:00 +0800</pubDate>
       <guid>https://pianist1900.github.io/notes/2025-10-22-nt-pycs-file-handling3/</guid>
-      <description>&lt;!-- &gt; 千里之行始于足下 --&gt;&#xA;&lt;h3 id=&#34;pandas输出处理与分析&#34;&gt;Pandas输出处理与分析&lt;/h3&gt;&#xA;&lt;p&gt;前面我们已经学习了&lt;code&gt;Pandas&lt;/code&gt; 的“基础操作层”（读写数据、查看结构、筛选、增删改等，本节进入“数据处理与分析层”，也就是 &lt;code&gt;Pandas&lt;/code&gt; 的核心能力部分。核心是：掌握 &lt;code&gt;Pandas&lt;/code&gt; 在数据整理、统计分析、分组计算、时间序列处理等方面的常用功能，学会完成从“原始数据”到“分析结果”的关键步骤。&lt;/p&gt;</description>
+      <description>&lt;!-- &gt; 千里之行始于足下 --&gt;&#xA;&lt;h3 id=&#34;pandas数据处理分析与输出&#34;&gt;Pandas数据处理、分析与输出&lt;/h3&gt;&#xA;&lt;p&gt;前面我们已经学习了&lt;code&gt;Pandas&lt;/code&gt; 的基础操作，本节开始数据处理与分析层，也就是 &lt;code&gt;Pandas&lt;/code&gt; 的核心能力部分，需要掌握 &lt;code&gt;Pandas&lt;/code&gt; 在数据整理、统计分析、分组计算、时间序列处理等方面的常用功能，学会完成从“原始数据”到“分析结果”的关键步骤。&lt;/p&gt;</description>
     </item>
     <item>
-      <title>python学习｜文件处理(pandas进阶)</title>
+      <title>python学习5｜文件处理(pandas进阶)</title>
       <link>https://pianist1900.github.io/post/2025-10-22-nt-pycs-file-handling3/</link>
       <pubDate>Wed, 22 Oct 2025 09:00:00 +0800</pubDate>
       <guid>https://pianist1900.github.io/post/2025-10-22-nt-pycs-file-handling3/</guid>
       <description>&lt;!-- &gt; 千里之行始于足下 --&gt;&#xA;&lt;h3 id=&#34;pandas数据处理分析与输出&#34;&gt;Pandas数据处理、分析与输出&lt;/h3&gt;&#xA;&lt;p&gt;前面我们已经学习了&lt;code&gt;Pandas&lt;/code&gt; 的基础操作，本节开始数据处理与分析层，也就是 &lt;code&gt;Pandas&lt;/code&gt; 的核心能力部分，需要掌握 &lt;code&gt;Pandas&lt;/code&gt; 在数据整理、统计分析、分组计算、时间序列处理等方面的常用功能，学会完成从“原始数据”到“分析结果”的关键步骤。&lt;/p&gt;</description>
     </item>
     <item>
-      <title>python学习｜文件处理(pandas)</title>
+      <title>python学习4｜文件处理(pandas)</title>
       <link>https://pianist1900.github.io/notes/2025-10-12-nt-pycs-file-handling2/</link>
       <pubDate>Sat, 11 Oct 2025 09:00:00 +0800</pubDate>
       <guid>https://pianist1900.github.io/notes/2025-10-12-nt-pycs-file-handling2/</guid>
       <description>&lt;!-- &gt; 千里之行始于足下 --&gt;&#xA;&lt;h3 id=&#34;pandas库处理数据&#34;&gt;Pandas库处理数据&lt;/h3&gt;&#xA;&lt;p&gt;本节续接着上节学习的open()函数，主要讲解pandas读取文件，熟悉文件操作与 pandas 读取方法都是必须的技能&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;利用pandas库读取文件&lt;/strong&gt;&lt;br&gt;&#xA;在&lt;code&gt;Python&lt;/code&gt;中，&lt;code&gt;Pandas&lt;/code&gt;是&lt;code&gt;Python&lt;/code&gt;中最常用、最强大的数据分析库之一， 它的名字来源于 “Panel Data”（面板数据），最初用于经济学和统计学中的多维数据处理，如今已成为数据科学、机器学习，兴许环境科学中不可或缺的工具，它提供了极其方便的文件读写函数，常见文件读取格式包括CSV、Excel、JSON、TXT等。&lt;br&gt;&#xA;下面我们用实际例子进行对比讲解，数据内容如下表所示：&lt;/p&gt;</description>
     </item>
     <item>
-      <title>python学习｜文件处理(pandas)</title>
+      <title>python学习4｜文件处理(pandas)</title>
       <link>https://pianist1900.github.io/post/2025-10-12-nt-pycs-file-handling2/</link>
       <pubDate>Sat, 11 Oct 2025 09:00:00 +0800</pubDate>
       <guid>https://pianist1900.github.io/post/2025-10-12-nt-pycs-file-handling2/</guid>
       <description>&lt;!-- &gt; 千里之行始于足下 --&gt;&#xA;&lt;h3 id=&#34;pandas库处理数据&#34;&gt;Pandas库处理数据&lt;/h3&gt;&#xA;&lt;p&gt;本节续接着上节学习的open()函数，主要讲解pandas读取文件，熟悉文件操作与 pandas 读取方法都是必须的技能&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;利用pandas库读取文件&lt;/strong&gt;&lt;br&gt;&#xA;在&lt;code&gt;Python&lt;/code&gt;中，&lt;code&gt;Pandas&lt;/code&gt;是&lt;code&gt;Python&lt;/code&gt;中最常用、最强大的数据分析库之一， 它的名字来源于 “Panel Data”（面板数据），最初用于经济学和统计学中的多维数据处理，如今已成为数据科学、机器学习，兴许环境科学中不可或缺的工具，它提供了极其方便的文件读写函数，常见文件读取格式包括CSV、Excel、JSON、TXT等。&lt;br&gt;&#xA;下面我们用实际例子进行对比讲解，数据内容如下表所示：&lt;/p&gt;</description>
     </item>
     <item>
-      <title>python学习｜文件处理</title>
+      <title>python学习3｜文件处理</title>
       <link>https://pianist1900.github.io/notes/2025-10-06-nt-pycs-file-handling/</link>
       <pubDate>Mon, 06 Oct 2025 09:00:00 +0800</pubDate>
       <guid>https://pianist1900.github.io/notes/2025-10-06-nt-pycs-file-handling/</guid>
       <description>&lt;!-- &gt; 千里之行始于足下 --&gt;&#xA;&lt;h3 id=&#34;python-文件处理&#34;&gt;Python 文件处理&lt;/h3&gt;&#xA;&lt;p&gt;文件处理是数据处理与分析的核心，python有多种文件处理方式，本部分内容重点讲解python的基础文件处理，包括读写文件、文件操作以及多个文件读取等&lt;/p&gt;</description>
     </item>
     <item>
-      <title>python学习｜文件处理</title>
+      <title>python学习3｜文件处理</title>
       <link>https://pianist1900.github.io/post/2025-10-06-nt-pycs-file-handling/</link>
       <pubDate>Mon, 06 Oct 2025 09:00:00 +0800</pubDate>
       <guid>https://pianist1900.github.io/post/2025-10-06-nt-pycs-file-handling/</guid>
       <description>&lt;!-- &gt; 千里之行始于足下 --&gt;&#xA;&lt;h3 id=&#34;python-文件处理&#34;&gt;Python 文件处理&lt;/h3&gt;&#xA;&lt;p&gt;文件处理是数据处理与分析的核心，python有多种文件处理方式，本部分内容重点讲解python的基础文件处理，包括读写文件、文件操作以及多个文件读取等&lt;/p&gt;</description>
     </item>
     <item>
-      <title>python学习｜基础语法</title>
+      <title>python学习2｜基础语法</title>
       <link>https://pianist1900.github.io/notes/2025-09-20-nt-pycs-basic/</link>
       <pubDate>Sat, 20 Sep 2025 09:00:00 +0800</pubDate>
       <guid>https://pianist1900.github.io/notes/2025-09-20-nt-pycs-basic/</guid>
-      <description>&lt;!-- &gt; 千里之行始于足下 --&gt;&#xA;&lt;h3 id=&#34;python-基础语法&#34;&gt;Python 基础语法&lt;/h3&gt;&#xA;&lt;p&gt;本部分内容，将从 Python 最基本的语法开始，逐步学习变量、数据类型等内容。网络上有较多的参考视频和网站，可自行寻找参考学习，宜精不宜多。&lt;/p&gt;</description>
+      <description>&lt;!-- &gt; 千里之行始于足下 --&gt;&#xA;&lt;p&gt;本部分内容，将从 Python 最基本的语法开始，逐步学习变量、数据类型等内容。网络上有较多的参考视频和网站，可自行寻找参考学习，宜精不宜多。&lt;/p&gt;</description>
     </item>
     <item>
-      <title>python学习｜基础语法</title>
+      <title>python学习2｜基础语法</title>
       <link>https://pianist1900.github.io/post/2025-09-20-nt-pycs-basic/</link>
       <pubDate>Sat, 20 Sep 2025 09:00:00 +0800</pubDate>
       <guid>https://pianist1900.github.io/post/2025-09-20-nt-pycs-basic/</guid>
       <description>&lt;!-- &gt; 千里之行始于足下 --&gt;&#xA;&lt;p&gt;本部分内容，将从 Python 最基本的语法开始，逐步学习变量、数据类型等内容。网络上有较多的参考视频和网站，可自行寻找参考学习，宜精不宜多。&lt;/p&gt;</description>
     </item>
     <item>
-      <title>python学习｜安装</title>
-      <link>https://pianist1900.github.io/post/2025-09-16-nt-pycs-install/</link>
-      <pubDate>Tue, 16 Sep 2025 09:00:00 +0800</pubDate>
-      <guid>https://pianist1900.github.io/post/2025-09-16-nt-pycs-install/</guid>
-      <description>&lt;!-- &gt; 千里之行始于足下 --&gt;&#xA;&lt;h3 id=&#34;python-installcondavscode方案&#34;&gt;Python install(conda+VScode方案)&lt;/h3&gt;&#xA;&lt;p&gt;选择VScode+conda方案主要是因为VScode对不同代码的支持还算不错，同时conda能很好的管理库，虽然我主要是用python，但是这个方案是我认为目前最合适我的方案，主要用于科学分析。&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>python学习｜安装与第一个程序</title>
+      <title>python学习1｜安装</title>
       <link>https://pianist1900.github.io/notes/2025-09-16-nt-pycs-install/</link>
       <pubDate>Tue, 16 Sep 2025 09:00:00 +0800</pubDate>
       <guid>https://pianist1900.github.io/notes/2025-09-16-nt-pycs-install/</guid>
+      <description>&lt;!-- &gt; 千里之行始于足下 --&gt;&#xA;&lt;h3 id=&#34;python-installcondavscode方案&#34;&gt;Python install(conda+VScode方案)&lt;/h3&gt;&#xA;&lt;p&gt;选择VScode+conda方案主要是因为VScode对不同代码的支持还算不错，同时conda能很好的管理库，虽然我主要是用python，但是这个方案是我认为目前最合适我的方案，主要用于科学分析。&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>python学习1｜安装</title>
+      <link>https://pianist1900.github.io/post/2025-09-16-nt-pycs-install/</link>
+      <pubDate>Tue, 16 Sep 2025 09:00:00 +0800</pubDate>
+      <guid>https://pianist1900.github.io/post/2025-09-16-nt-pycs-install/</guid>
       <description>&lt;!-- &gt; 千里之行始于足下 --&gt;&#xA;&lt;h3 id=&#34;python-installcondavscode方案&#34;&gt;Python install(conda+VScode方案)&lt;/h3&gt;&#xA;&lt;p&gt;选择VScode+conda方案主要是因为VScode对不同代码的支持还算不错，同时conda能很好的管理库，虽然我主要是用python，但是这个方案是我认为目前最合适我的方案，主要用于科学分析。&lt;/p&gt;</description>
     </item>
     <item>
@@ -122,10 +115,10 @@
     </item>
     <item>
       <title>开站记｜总有那么多想做的事</title>
-      <link>https://pianist1900.github.io/reading/2025-09-09-rd-qitedeyisheng/</link>
+      <link>https://pianist1900.github.io/thoughts/2025-09-09-rd-qitedeyisheng/</link>
       <pubDate>Tue, 09 Sep 2025 09:00:00 +0800</pubDate>
-      <guid>https://pianist1900.github.io/reading/2025-09-09-rd-qitedeyisheng/</guid>
-      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;流水不争先，争的是滔滔不绝。&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;缘起一生的奋斗目标&#34;&gt;缘起：一生的奋斗目标&lt;/h2&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;strong&gt;浣溪沙·最怕问初衷&lt;/strong&gt;&lt;br&gt;&#xA;“最怕问初衷，大梦成空。 眉间鬓上老英雄，剑甲鞮鍪封厚土，说甚擒龙。 壮志付西风，逝去无踪。 少年早作一闲翁，诗酒琴棋终日里，岁月匆匆。”初到燕园，被问得最多的是为什么来，当时的回答主要是对原来地方的不满，其实还有另外一个面，就是对未来的构想，其实对未来我是有一定的构想的，一个小小的梦，只是随着时间推移，慢慢的不提了。4年过去，似乎一切由变得清晰。&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;&#xA;  &lt;img src=&#34;https://pianist1900.github.io/img/post/2025-09-09-rd-2.jpg&#34; alt=&#34;&#34;&gt;&#xA;&#xA;&#xA;2. &lt;strong&gt;有目标总归是好的&lt;/strong&gt;&lt;br&gt;&#xA;从过往的经历来看，人是会变的，但是有一些东西却逐渐沉淀下来，那就是有一个目标，然后就像李小龙说的，目标并不一定是为了实现，而是有一个可以标准的靶子。但是要实现这个目标，需要有太多要做的事情，同时开展过多的事情，会让人开始迷茫，一种倦怠的情绪开始蔓延，不再是雄心勃勃，眼里的光开始暗淡。于是乎开始寻找支撑的力量，最近总是从视频中寻找力量，至于为什么则是因为视频易获取，尤其是小视频，但这终归得不到答案，继而更加彷徨、忧郁和沉沦。沉沦之后，又开始挣扎爬起，想到了行动的力量，想到了其实很多事并不会花费那么多时间，天下事行则易，继而想起了若干年前看的《奇特的一生》。人真的可以做成很多事。&lt;/p&gt;</description>
+      <guid>https://pianist1900.github.io/thoughts/2025-09-09-rd-qitedeyisheng/</guid>
+      <description>&lt;!-- &gt; 流水不争先，争的是滔滔不绝。  --&gt;&#xA;&lt;h3 id=&#34;缘起一生的奋斗目标&#34;&gt;缘起：一生的奋斗目标&lt;/h3&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&lt;strong&gt;浣溪沙·最怕问初衷&lt;/strong&gt;&lt;br&gt;&#xA;“最怕问初衷，大梦成空。 眉间鬓上老英雄，剑甲鞮鍪封厚土，说甚擒龙。 壮志付西风，逝去无踪。 少年早作一闲翁，诗酒琴棋终日里，岁月匆匆。”初到燕园，被问得最多的是为什么来，当时的回答主要是对原来地方的不满，其实还有另外一个面，就是对未来的构想，其实对未来我是有一定的构想的，一个小小的梦，只是随着时间推移，慢慢的不提了。4年过去，似乎一切由变得清晰。&lt;/li&gt;&#xA;&lt;/ol&gt;&#xA;&lt;p&gt;&#xA;  &lt;img src=&#34;https://pianist1900.github.io/img/post/2025-09-09-rd-2.jpg&#34; alt=&#34;&#34;&gt;&#xA;&#xA;&#xA;2. &lt;strong&gt;有目标总归是好的&lt;/strong&gt;&lt;br&gt;&#xA;从过往的经历来看，人是会变的，但是有一些东西却逐渐沉淀下来，那就是有一个目标，然后就像李小龙说的，目标并不一定是为了实现，而是有一个可以标准的靶子。但是要实现这个目标，需要有太多要做的事情，同时开展过多的事情，会让人开始迷茫，一种倦怠的情绪开始蔓延，不再是雄心勃勃，眼里的光开始暗淡。于是乎开始寻找支撑的力量，最近总是从视频中寻找力量，至于为什么则是因为视频易获取，尤其是小视频，但这终归得不到答案，继而更加彷徨、忧郁和沉沦。沉沦之后，又开始挣扎爬起，想到了行动的力量，想到了其实很多事并不会花费那么多时间，天下事行则易，继而想起了若干年前看的《奇特的一生》。人真的可以做成很多事。&lt;/p&gt;</description>
     </item>
     <item>
       <title>开站记</title>
@@ -136,9 +129,9 @@
     </item>
     <item>
       <title>开站记｜写在遗忘之前</title>
-      <link>https://pianist1900.github.io/notes/hello-world/</link>
+      <link>https://pianist1900.github.io/thoughts/hello-world/</link>
       <pubDate>Sat, 06 Sep 2025 09:00:00 +0800</pubDate>
-      <guid>https://pianist1900.github.io/notes/hello-world/</guid>
+      <guid>https://pianist1900.github.io/thoughts/hello-world/</guid>
       <description>&lt;blockquote&gt;&#xA;&lt;p&gt;山是山来海是海，知从行中来。&lt;/p&gt;&lt;/blockquote&gt;&#xA;&lt;h2 id=&#34;为什么做这个网站&#34;&gt;为什么做这个网站&lt;/h2&gt;&#xA;&lt;p&gt;这个站点有三个目的：&lt;/p&gt;&#xA;&lt;ol&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;&lt;strong&gt;记录自己的生活与见解&lt;/strong&gt;&lt;br&gt;&#xA;包括读书、旅行、日常所见所思。数字社会里信息滚滚向前，我希望把属于自己的观察、判断与小小的创见沉淀下来，哪怕只是一个片段，也能成为将来的参照。&lt;/p&gt;</description>
     </item>
     <item>

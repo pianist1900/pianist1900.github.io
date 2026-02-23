@@ -15,9 +15,9 @@
     
 
     
-    <meta name="title" content="python学习｜基础语法" />
-    <meta property="og:title" content="python学习｜基础语法" />
-    <meta property="twitter:title" content="python学习｜基础语法" />
+    <meta name="title" content="python学习2｜基础语法" />
+    <meta property="og:title" content="python学习2｜基础语法" />
+    <meta property="twitter:title" content="python学习2｜基础语法" />
     
 
     
@@ -36,7 +36,7 @@
     <meta name="keyword"  content="Will Gong, 龚元均, Will Gong Blog, 博客, 个人网站, 互联网, 大气化学, 数据分析">
     <link rel="shortcut icon" href="/img/favicon.ico">
 
-    <title>python学习｜基础语法 | Gong&#39;s Blog</title>
+    <title>python学习2｜基础语法 | Gong&#39;s Blog</title>
 
     <link rel="canonical" href="/notes/2025-09-20-nt-pycs-basic/">
 
@@ -107,7 +107,7 @@
 		    
                         <li><a href="/atmosphere//">ATMOSPHERE</a></li>
                     
-                        <li><a href="/reading//">READING</a></li>
+                        <li><a href="/thoughts//">THOUGHTS</a></li>
                     
                         <li><a href="/notes//">NOTES</a></li>
                     
@@ -154,14 +154,37 @@
 
 
 
-<header class="intro-header" style="background-image: url('/img/home-bg-flight.jpg')">
+
+<style type="text/css">
+    header.intro-header {
+        background-image: url('/img/home-notes-bg.jpeg')
+    }
+</style>
+
+<header class="intro-header" >
+
     <div class="container">
         <div class="row">
-            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1 ">
-                <div class="site-heading">
-                    <h1>龚说龚有理 </h1>
-                    
-		    <span class="subheading">山是山来海是海，知从行中来</span>
+            <div class="col-lg-8 col-lg-offset-2 col-md-10 col-md-offset-1">
+                <div class="post-heading">
+                    <div class="tags">
+                        
+                    </div>
+                    <h1>python学习2｜基础语法</h1>
+                    <h2 class="subheading">千里之行始于足下</h2>
+                    <span class="meta">
+                        
+                            Posted by 
+                            
+                                Will Gong
+                             
+                            on 
+                            Saturday, September 20, 2025
+                            
+                            
+                            
+                            
+                    </span>
                 </div>
             </div>
         </div>
@@ -174,28 +197,25 @@
 <article>
     <div class="container">
         <div class="row">
+
             
             <div class="
-            col-lg-8 col-lg-offset-1
-            col-md-8 col-md-offset-1
-            col-sm-12
-            col-xs-12
-            post-container">
-            
+                col-lg-8 col-lg-offset-2
+                col-md-10 col-md-offset-1
+                post-container">
+
+                
                 <!-- > 千里之行始于足下 -->
-<h3 id="python-基础语法">Python 基础语法</h3>
 <p>本部分内容，将从 Python 最基本的语法开始，逐步学习变量、数据类型等内容。网络上有较多的参考视频和网站，可自行寻找参考学习，宜精不宜多。</p>
-<ol>
-<li>
-<p><strong>基础的基础</strong><br>
-从print开始第一个程序</p>
+<h2 id="一些基础命令">一些基础命令</h2>
+<h4 id="从print开始">从print开始</h4>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(<span style="color:#f1fa8c">&#39;Hello world&#39;</span>)
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(<span style="color:#f1fa8c">&#39;life is short, but i use python&#39;</span>)
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(<span style="color:#f1fa8c">&#39;292930&#39;</span>)
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(<span style="color:#f1fa8c">&#39;my name is gong&#39;</span>)
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(<span style="color:#f1fa8c">&#39;my name is zhang&#39;</span>)
-</span></span></code></pre></div><p><strong>变量</strong><br>
-为了方便存储部分内容，引入变量概念，就像手机号对应的人名一样
+</span></span></code></pre></div><h4 id="变量"><strong>变量</strong></h4>
+<p>为了方便存储部分内容，引入变量概念，就像手机号对应的人名一样
 注意，python的执行方式是一行一行从前到后执行，如果没有先定义变量，限制性含变量的程序，系统找不到变量会报错</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span>name <span style="color:#ff79c6">=</span> <span style="color:#f1fa8c">&#39;Gong&#39;</span>
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(name)
@@ -216,8 +236,8 @@
 </span></span></code></pre></div><p>关键字是系统已经使用的名字，你不能再使用，可用以下命令查看</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#ff79c6">import</span> keyword
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(keyword<span style="color:#ff79c6">.</span>kwlist)
-</span></span></code></pre></div><p><strong>注释</strong><br>
-上面的三个引号里的内容为注释，注释用于提供文字说明，更好理解程序,包括<code>#内容</code>和<code>'''内容'''</code>两种方式<br>
+</span></span></code></pre></div><h4 id="注释"><strong>注释</strong></h4>
+<p>上面的三个引号里的内容为注释，注释用于提供文字说明，更好理解程序,包括<code>#内容</code>和<code>'''内容'''</code>两种方式<br>
 采用#开头的，后面都是注释，注释不执行，可在程序前，也可在程序后<br>
 采用<code>'''内容'''</code>进行注释，可以是单引号，也可以是双引号，新版本似乎<code>&quot;&quot;&quot;</code>有所变化，建议采用<code>'''</code></p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#6272a4"># 这里是注释</span>
@@ -233,14 +253,14 @@
 </span></span></span><span style="display:flex;"><span><span style="color:#f1fa8c">与单引号
 </span></span></span><span style="display:flex;"><span><span style="color:#f1fa8c">注释一致
 </span></span></span><span style="display:flex;"><span><span style="color:#f1fa8c">&#34;&#34;&#34;</span>
-</span></span></code></pre></div><p><strong>换行与缩进</strong><br>
-python最具特色的就是使用缩进来表示代码块，通常为一个tab，缩进表示这一块内容从前到后运行，如下所示：</p>
+</span></span></code></pre></div><h4 id="换行与缩进"><strong>换行与缩进</strong></h4>
+<p>python最具特色的就是使用缩进来表示代码块，通常为一个tab，缩进表示这一块内容从前到后运行，如下所示：</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#ff79c6">if</span> <span style="color:#ff79c6">True</span>:
 </span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">print</span> (<span style="color:#f1fa8c">&#34;True&#34;</span>)
 </span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">print</span> (<span style="color:#f1fa8c">&#39;缩进很重要！&#39;</span>)
 </span></span><span style="display:flex;"><span><span style="color:#ff79c6">else</span>:
 </span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">print</span> (<span style="color:#f1fa8c">&#34;False&#34;</span>)
-</span></span><span style="display:flex;"><span>  <span style="color:#8be9fd;font-style:italic">print</span> (<span style="color:#f1fa8c">&#34;False&#34;</span>)    <span style="color:#6272a4"># 缩进不一致，会导致运行错误</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">print</span> (<span style="color:#f1fa8c">&#34;False&#34;</span>)    <span style="color:#6272a4"># 缩进不一致，会导致运行错误</span>
 </span></span></code></pre></div><p>当程序内容过多，一行写不完时，可以换行，如下所示</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span>item_one <span style="color:#ff79c6">=</span> <span style="color:#bd93f9">1</span>
 </span></span><span style="display:flex;"><span>item_two <span style="color:#ff79c6">=</span> <span style="color:#bd93f9">2</span>
@@ -250,7 +270,8 @@ python最具特色的就是使用缩进来表示代码块，通常为一个tab�
 </span></span><span style="display:flex;"><span>    item_two <span style="color:#ff79c6">+</span> \
 </span></span><span style="display:flex;"><span>    item_three
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(total)
-</span></span></code></pre></div><p>当输出需要换行时，可以用<code>\n</code>(换行),<code>\t</code>(制表符，1个tab=4个空格)等字符控制来执行</p>
+</span></span></code></pre></div><h4 id="其它">其它</h4>
+<p>当输出需要换行时，可以用<code>\n</code>(换行),<code>\t</code>(制表符，1个tab=4个空格)等字符控制来执行</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(<span style="color:#f1fa8c">&#39;happy new day!</span><span style="color:#f1fa8c">\t</span><span style="color:#f1fa8c">&#39;</span>)
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(<span style="color:#f1fa8c">&#39;happy new everyday!</span><span style="color:#f1fa8c">\n</span><span style="color:#f1fa8c">&#39;</span>)
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(<span style="color:#f1fa8c">&#39;another happy day&#39;</span>)
@@ -259,10 +280,8 @@ python最具特色的就是使用缩进来表示代码块，通常为一个tab�
 </span></span><span style="display:flex;"><span>s_str1 <span style="color:#ff79c6">=</span> <span style="color:#f1fa8c">&#39;i</span><span style="color:#f1fa8c">\&#39;</span><span style="color:#f1fa8c">m good&#39;</span>
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(s_str)
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(s_str1)
-</span></span></code></pre></div></li>
-<li>
-<p><strong>基本数据类型</strong><br>
-常见的python基础数据类型包含以下内容：</p>
+</span></span></code></pre></div><h2 id="基本数据类型"><strong>基本数据类型</strong></h2>
+<p>常见的python基础数据类型包含以下内容：</p>
 <ul>
 <li>number(数字)，主要操作相互转化和简单运算(<code>+</code>,<code>-</code>,<code>*</code>,<code>/</code>,<code>%</code>,<code>**</code>,<code>//</code>)</li>
 <li>string(字符串),主要操作有拼接、索引、切分等,字符串常见命令：<code>split</code>,<code>join</code>,<code>strip</code>,<code>replace</code>,<code>lower</code>,<code>upper</code>,<code>len</code></li>
@@ -271,7 +290,7 @@ python最具特色的就是使用缩进来表示代码块，通常为一个tab�
 <li>dict(字典),key==&gt;value(可以任意数据), dic = <code>{key1:value1,key2:value2}</code></li>
 <li>set</li>
 </ul>
-<p>2.1 <strong>数字</strong></p>
+<h4 id="数字"><strong>数字</strong></h4>
 <p>数字类型包括整数、浮点数、复数等，如下所示:</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span>a <span style="color:#ff79c6">=</span> <span style="color:#bd93f9">5</span>       <span style="color:#6272a4"># 整数 int</span>
 </span></span><span style="display:flex;"><span>b <span style="color:#ff79c6">=</span> <span style="color:#bd93f9">3.14</span>    <span style="color:#6272a4"># 浮点数 float</span>
@@ -314,8 +333,8 @@ python最具特色的就是使用缩进来表示代码块，通常为一个tab�
 </span></span><span style="display:flex;"><span>xy2 <span style="color:#ff79c6">=</span> x2<span style="color:#ff79c6">/</span>y2
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(xy2)
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">round</span>(xy2,<span style="color:#bd93f9">2</span>)
-</span></span></code></pre></div><p>2.2 <strong>字符串</strong><br>
-字符串常见的使用有索引、切片、拼接、重复以及删除等，实现对字符串的操作</p>
+</span></span></code></pre></div><h4 id="字符串"><strong>字符串</strong></h4>
+<p>字符串常见的使用有索引、切片、拼接、重复以及删除等，实现对字符串的操作</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span>string1 <span style="color:#ff79c6">=</span> <span style="color:#f1fa8c">&#39;This is a string&#39;</span>
 </span></span><span style="display:flex;"><span>string2 <span style="color:#ff79c6">=</span> <span style="color:#f1fa8c">&#39;and&#39;</span>
 </span></span><span style="display:flex;"><span>string3 <span style="color:#ff79c6">=</span> <span style="color:#f1fa8c">&#39;300&#39;</span>
@@ -393,8 +412,8 @@ python最具特色的就是使用缩进来表示代码块，通常为一个tab�
 <li>columns_name = &rsquo; 烷烃-乙烷(ppb) &rsquo; 两种方式输出乙烷.</li>
 <li>输出一段结果，采用format格式，包含自己的名字和身高，或其他的数字信息，要求两位小数</li>
 </ul>
-<p>2.2 <strong>列表</strong><br>
-列表用于存放不同类型的数据，类似一个抽屉，抽屉里的内容有顺序，可修改，也可包含不同类型</p>
+<h4 id="列表"><strong>列表</strong></h4>
+<p>列表用于存放不同类型的数据，类似一个抽屉，抽屉里的内容有顺序，可修改，也可包含不同类型</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span>list1 <span style="color:#ff79c6">=</span> [<span style="color:#bd93f9">1</span>,<span style="color:#bd93f9">2</span>,<span style="color:#bd93f9">3</span>,<span style="color:#bd93f9">4</span>,<span style="color:#bd93f9">5</span>]
 </span></span><span style="display:flex;"><span>list2 <span style="color:#ff79c6">=</span> [<span style="color:#f1fa8c">&#39;a&#39;</span>,<span style="color:#f1fa8c">&#39;b&#39;</span>,<span style="color:#f1fa8c">&#39;c&#39;</span>,<span style="color:#f1fa8c">&#39;d&#39;</span>,<span style="color:#f1fa8c">&#39;e&#39;</span>]
 </span></span><span style="display:flex;"><span>a_list <span style="color:#ff79c6">=</span> [<span style="color:#bd93f9">12</span>,<span style="color:#bd93f9">13</span>,<span style="color:#f1fa8c">&#39;data&#39;</span>,<span style="color:#f1fa8c">&#39;today&#39;</span>,[<span style="color:#f1fa8c">&#39;你&#39;</span>,<span style="color:#f1fa8c">&#39;真棒&#39;</span>],<span style="color:#bd93f9">12</span>]
@@ -441,8 +460,8 @@ python最具特色的就是使用缩进来表示代码块，通常为一个tab�
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(b_list<span style="color:#ff79c6">.</span>count(<span style="color:#bd93f9">3</span>)) <span style="color:#6272a4">#计算出现次数</span>
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(<span style="color:#f1fa8c">&#39;b_list has </span><span style="color:#f1fa8c">{}</span><span style="color:#f1fa8c"> elements.&#39;</span><span style="color:#ff79c6">.</span>format(<span style="color:#8be9fd;font-style:italic">len</span>(b_list)))<span style="color:#6272a4">#len,max,min,count</span>
-</span></span></code></pre></div><p>2.3 <strong>元组数据</strong>
-元组类似列表，但不可修改，元组使用小括号(),英文的小括号</p>
+</span></span></code></pre></div><h4 id="元组数据"><strong>元组数据</strong></h4>
+<p>元组类似列表，但不可修改，元组使用英文的小括号</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span>tup1 <span style="color:#ff79c6">=</span> (<span style="color:#bd93f9">1</span>,<span style="color:#bd93f9">2</span>,<span style="color:#bd93f9">3</span>,<span style="color:#bd93f9">4</span>,<span style="color:#bd93f9">5</span>)
 </span></span><span style="display:flex;"><span>tup2 <span style="color:#ff79c6">=</span> <span style="color:#f1fa8c">&#39;a&#39;</span>,<span style="color:#f1fa8c">&#39;b&#39;</span>,<span style="color:#f1fa8c">&#39;c&#39;</span>,<span style="color:#f1fa8c">&#39;d&#39;</span>,<span style="color:#f1fa8c">&#39;e&#39;</span>
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(tup1)
@@ -454,8 +473,8 @@ python最具特色的就是使用缩进来表示代码块，通常为一个tab�
 </span></span><span style="display:flex;"><span><span style="color:#6272a4">#delete tuple element,delete all tuple</span>
 </span></span><span style="display:flex;"><span><span style="color:#ff79c6">del</span> tup2
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(tup2)
-</span></span></code></pre></div><p>2.4 <strong>字典数据</strong>
-字典是另一种可变容器模型，且可存储任意类型对象，key==&gt;value(可以任意数据), 每个对之间用逗号(,)分割，整个字典包括在花括号 {} 中，类似这样的结构：<code>dic = {key1:value1,key2:value2}</code><br>
+</span></span></code></pre></div><h4 id="字典数据"><strong>字典数据</strong></h4>
+<p>字典是另一种可变容器模型，且可存储任意类型对象，key:value成一对, 每个对之间用<code>,</code>分割，整个字典包括在<code>{}</code>中，类似这样的结构：<code>dic = {key1:value1,key2:value2}</code><br>
 value可以取任何数据类型,既可以是标准的对象，也可以是用户定义的，
 key必须是不可变的，且不允许同一个键出现两次，所以可以用数字，字符串或元组充当，而用列表就不行
 创建时如果同一个键被赋值两次，后一个值会被记住</p>
@@ -479,12 +498,125 @@ key必须是不可变的，且不允许同一个键出现两次，所以可以�
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(dict1)
 </span></span><span style="display:flex;"><span>
 </span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(dict1<span style="color:#ff79c6">.</span>get(<span style="color:#f1fa8c">&#39;Name&#39;</span>))
-</span></span></code></pre></div></li>
-</ol>
+</span></span></code></pre></div><h2 id="程序控制">程序控制</h2>
+<h4 id="条件控制if-else">条件控制if-else</h4>
+<p><code>if-else</code>是通过一条或多条语句的执行结果（True 或者 False）来决定执行的代码块,如下所示：</p>
+<pre tabindex="0"><code>if condition_1:
+    statement_block_1
+elif condition_2:
+    statement_block_2
+else:
+    statement_block_3
+</code></pre><p>如果 &ldquo;condition_1&rdquo; 为 True 将执行 &ldquo;statement_block_1&rdquo; 块语句
+如果 &ldquo;condition_1&rdquo; 为False，将判断 &ldquo;condition_2&rdquo;
+如果&quot;condition_2&quot; 为 True 将执行 &ldquo;statement_block_2&rdquo; 块语句
+如果 &ldquo;condition_2&rdquo; 为False，将执行&quot;statement_block_3&quot;块语句
+具体例子来看<code>if–else</code></p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-PYTHON" data-lang="PYTHON"><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(a_list)
+</span></span><span style="display:flex;"><span><span style="color:#ff79c6">if</span> <span style="color:#bd93f9">3</span> <span style="color:#ff79c6">in</span> a_list:
+</span></span><span style="display:flex;"><span>    a_list<span style="color:#ff79c6">.</span>append(<span style="color:#f1fa8c">&#39;new&#39;</span>)
+</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">print</span>(a_list)
+</span></span><span style="display:flex;"><span><span style="color:#ff79c6">else</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">print</span>(<span style="color:#f1fa8c">&#39;not in&#39;</span>)
+</span></span></code></pre></div><p>当有多个if时，需要用<code>if–elif–else</code></p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-python" data-lang="python"><span style="display:flex;"><span>aqi <span style="color:#ff79c6">=</span> <span style="color:#bd93f9">130</span>
+</span></span><span style="display:flex;"><span><span style="color:#ff79c6">if</span> aqi <span style="color:#ff79c6">&lt;</span> <span style="color:#bd93f9">100</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">print</span>(<span style="color:#f1fa8c">&#39;a litter than 100&#39;</span>)
+</span></span><span style="display:flex;"><span><span style="color:#ff79c6">elif</span> aqi <span style="color:#ff79c6">&lt;</span> <span style="color:#bd93f9">200</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">print</span>(<span style="color:#f1fa8c">&#39;a is between 100 and 200&#39;</span>)
+</span></span><span style="display:flex;"><span><span style="color:#ff79c6">elif</span> aqi <span style="color:#ff79c6">&lt;</span> <span style="color:#bd93f9">300</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">print</span>(<span style="color:#f1fa8c">&#39;a is between 200 and 300&#39;</span>)
+</span></span><span style="display:flex;"><span><span style="color:#ff79c6">else</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">print</span>(<span style="color:#f1fa8c">&#39;Done&#39;</span>)
+</span></span></code></pre></div><h4 id="循环控制for">循环控制for</h4>
+<p>Python中<code>for</code>循环可以遍历任何可迭代对象，如一个列表或者一个字符串</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-PYTHON" data-lang="PYTHON"><span style="display:flex;"><span><span style="color:#ff79c6">for</span> x <span style="color:#ff79c6">in</span> string1: 循环字符串
+</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">print</span>(x)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span><span style="color:#ff79c6">for</span> x <span style="color:#ff79c6">in</span> a_list: 循环列表
+</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">print</span>(x)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>xy <span style="color:#ff79c6">=</span> <span style="color:#8be9fd;font-style:italic">range</span>(<span style="color:#bd93f9">1</span>,<span style="color:#bd93f9">12</span>,<span style="color:#bd93f9">3</span>) <span style="color:#6272a4">#range生成序列数</span>
+</span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(xy)
+</span></span><span style="display:flex;"><span><span style="color:#ff79c6">for</span> i <span style="color:#ff79c6">in</span> xy:
+</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">print</span>(i)
+</span></span><span style="display:flex;"><span>
+</span></span><span style="display:flex;"><span>months <span style="color:#ff79c6">=</span> [<span style="color:#f1fa8c">&#39;Jan&#39;</span>, <span style="color:#f1fa8c">&#39;Feb&#39;</span>, <span style="color:#f1fa8c">&#39;Mar&#39;</span>, <span style="color:#f1fa8c">&#39;Apr&#39;</span>, <span style="color:#f1fa8c">&#39;May&#39;</span>, <span style="color:#f1fa8c">&#39;Jun&#39;</span>, <span style="color:#f1fa8c">&#39;Jul&#39;</span>, <span style="color:#f1fa8c">&#39;Aug&#39;</span>, <span style="color:#f1fa8c">&#39;Sep&#39;</span>, <span style="color:#f1fa8c">&#39;Oct&#39;</span>, <span style="color:#f1fa8c">&#39;Nov&#39;</span>, <span style="color:#f1fa8c">&#39;Dec&#39;</span>]
+</span></span><span style="display:flex;"><span>new_m <span style="color:#ff79c6">=</span> []
+</span></span><span style="display:flex;"><span><span style="color:#ff79c6">for</span> m <span style="color:#ff79c6">in</span> months:
+</span></span><span style="display:flex;"><span>    m <span style="color:#ff79c6">=</span> m<span style="color:#ff79c6">+</span><span style="color:#f1fa8c">&#39;_&#39;</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#6272a4"># print(m)</span>
+</span></span><span style="display:flex;"><span>    new_m<span style="color:#ff79c6">.</span>append(m)
+</span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(new_m)
+</span></span></code></pre></div><h4 id="循环控制while">循环控制while</h4>
+<p>python中while是条件判断，满足条件则执行while下的代码块，不满足则跳出代码块</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-PYTHON" data-lang="PYTHON"><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">sum</span> <span style="color:#ff79c6">=</span> <span style="color:#bd93f9">0</span>
+</span></span><span style="display:flex;"><span>n <span style="color:#ff79c6">=</span> <span style="color:#bd93f9">5</span>
+</span></span><span style="display:flex;"><span><span style="color:#ff79c6">while</span> n <span style="color:#ff79c6">&gt;</span> <span style="color:#bd93f9">0</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">sum</span> <span style="color:#ff79c6">=</span> <span style="color:#8be9fd;font-style:italic">sum</span> <span style="color:#ff79c6">+</span> n
+</span></span><span style="display:flex;"><span>    n <span style="color:#ff79c6">=</span> n <span style="color:#ff79c6">-</span> <span style="color:#bd93f9">2</span>
+</span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(<span style="color:#8be9fd;font-style:italic">sum</span>)
+</span></span></code></pre></div><p>除简单的<code>while</code>外，还可以配合break和continue来使用，以下是两个例子：</p>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-PYTHON" data-lang="PYTHON"><span style="display:flex;"><span>n <span style="color:#ff79c6">=</span> <span style="color:#bd93f9">1</span>
+</span></span><span style="display:flex;"><span><span style="color:#ff79c6">while</span> n <span style="color:#ff79c6">&lt;=</span> <span style="color:#bd93f9">10</span>:
+</span></span><span style="display:flex;"><span>    <span style="color:#ff79c6">if</span> n <span style="color:#ff79c6">&gt;</span> <span style="color:#bd93f9">5</span>: <span style="color:#6272a4"># 当n = 11时，条件满足，执行break语句</span>
+</span></span><span style="display:flex;"><span>        <span style="color:#ff79c6">break</span> <span style="color:#6272a4"># break语句会结束当前循环</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">print</span>(n)
+</span></span><span style="display:flex;"><span>    n <span style="color:#ff79c6">=</span> n <span style="color:#ff79c6">+</span> <span style="color:#bd93f9">1</span>
+</span></span><span style="display:flex;"><span><span style="color:#8be9fd;font-style:italic">print</span>(<span style="color:#f1fa8c">&#39;END&#39;</span>)
+</span></span></code></pre></div><div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#282a36;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-PYTHON" data-lang="PYTHON"><span style="display:flex;"><span>n <span style="color:#ff79c6">=</span> <span style="color:#bd93f9">0</span>
+</span></span><span style="display:flex;"><span><span style="color:#ff79c6">while</span> n <span style="color:#ff79c6">&lt;</span> <span style="color:#bd93f9">10</span>:
+</span></span><span style="display:flex;"><span>    n <span style="color:#ff79c6">=</span> n <span style="color:#ff79c6">+</span> <span style="color:#bd93f9">1</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#ff79c6">if</span> n <span style="color:#ff79c6">%</span> <span style="color:#bd93f9">2</span> <span style="color:#ff79c6">==</span> <span style="color:#bd93f9">0</span>: <span style="color:#6272a4"># 如果n是偶数，执行continue语句</span>
+</span></span><span style="display:flex;"><span>        <span style="color:#ff79c6">continue</span> <span style="color:#6272a4"># continue语句会直接继续下一轮循环，后续的print()语句不会执行</span>
+</span></span><span style="display:flex;"><span>    <span style="color:#8be9fd;font-style:italic">print</span>(n)
+</span></span></code></pre></div><p>另一个小小练习</p>
+<pre tabindex="0"><code>#homework 1
+months = [&#39;Jan&#39;, &#39;Feb&#39;, &#39;Mar&#39;, &#39;Apr&#39;, &#39;Jun&#39;,  &#39;Aug&#39;, &#39;Sep&#39;,  &#39;Nov&#39;, &#39;Dec&#39;]
+#查找缺失月份，并打印出来
 
-            
-             
-            
+#homework 2
+a_list = [2,3,4,5,6,7,8,5,4,7,10,3,3,2,5,6,11]
+#输出非重复的序列值
+
+# homework 3
+a_list = [12,13,&#39;data&#39;,&#39;today&#39;,[&#39;龚先生&#39;,&#39;真棒&#39;],12]
+#将龚先生替换为自己的名字
+
+#homework 4 
+# 输入一个数，计算是否润年
+
+#homework 5
+#根据输入的AQI计算污染等级
+</code></pre><h2 id="下载练习">下载练习</h2>
+<p>如果你看完到这里还没放弃，说明你真的愿学，送你一个以上内容的jupyter notebook文件。如果你需要一个练习，可以尝试下载后执行练习，<a href="/downloads/2_python_basic.zip">pyton_basic.ipynb</a>。</p>
+<h2 id="参考">参考</h2>
+<ul>
+<li><a href="https://www.runoob.com/python3/python3-conditional-statements.html">https://www.runoob.com/python3/python3-conditional-statements.html</a></li>
+</ul>
+
+
+                
+
+                
+                <hr>
+                <ul class="pager">
+                    
+                    <li class="previous">
+                        <a href="/notes/2025-09-16-nt-pycs-install/" data-toggle="tooltip" data-placement="top" title="python学习1｜安装">&larr;
+                            Previous Post</a>
+                    </li>
+                    
+                    
+                    <li class="next">
+                        <a href="/notes/2025-10-06-nt-pycs-file-handling/" data-toggle="tooltip" data-placement="top" title="python学习3｜文件处理">Next
+                            Post &rarr;</a>
+                    </li>
+                    
+                </ul>
+                
+
+                
 <script src="https://giscus.app/client.js"
         data-repo="pianist1900/pianist1900.github.io"
         data-repo-id="R_kgDOPmSUaw"
@@ -503,30 +635,37 @@ key必须是不可变的，且不允许同一个键出现两次，所以可以�
 
 
 
+            </div>
+
             
+            
+            <div class="
+                col-lg-2 col-lg-offset-0
+                visible-lg-block
+                sidebar-container
+                catalog-container">
+                <div class="side-catalog">
+                    <hr class="hidden-sm hidden-xs">
+                    <h5>
+                        <a class="catalog-toggle" href="#">CATALOG</a>
+                    </h5>
+                    <ul class="catalog-body"></ul>
+                </div>
             </div>
             
+
             
+            <div class="
+                col-lg-8 col-lg-offset-2
+                col-md-10 col-md-offset-1
+                sidebar-container">
 
-<div class="
-    col-lg-3 col-lg-offset-0
-    col-md-3 col-md-offset-0
-    col-sm-12
-    col-xs-12
-    sidebar-container
-">
-    
-	
-    
-    
-    
-    
+                
+                
 
-    
-    
-    
-</div>
-
+                
+                
+            </div>
         </div>
     </div>
 </article>
@@ -581,7 +720,7 @@ key必须是不可变的，且不允许同一个键出现两次，所以可以�
            
              </ul>
 		<p class="copyright text-muted">
-                    Copyright &copy; 龚说龚有理 2025
+                    Copyright &copy; 龚说龚有理 2026
                     
                 </p>
             </div>
